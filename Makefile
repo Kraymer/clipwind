@@ -1,4 +1,4 @@
-UUID        := clipwind@farajzadeh
+UUID        := clipwind@kraymer
 INSTALL_DIR := $(HOME)/.local/share/gnome-shell/extensions/$(UUID)
 SOURCES     := metadata.json extension.js prefs.js stylesheet.css
 SCHEMA      := schemas/org.gnome.shell.extensions.clipwind.gschema.xml

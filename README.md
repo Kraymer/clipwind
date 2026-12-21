@@ -39,19 +39,25 @@ Inspired by [Flycut](https://github.com/TermiT/Flycut) on macOS.
 
 ## Install
 
-These instructions install this fork, [Kraymer/clipwind](https://github.com/Kraymer/clipwind), which adds images to the history. It keeps the extension ID `clipwind@farajzadeh`, so it replaces the original Clipwind if you had it installed.
+These instructions install this fork, [Kraymer/clipwind](https://github.com/Kraymer/clipwind), which adds images to the history. It is listed as **Clipwind-kraymer-fork**, with the extension ID `clipwind@kraymer`. It uses the same settings and history as the original Clipwind, so if you had the original installed, turn it off first and you keep everything:
+
+```bash
+gnome-extensions disable clipwind@farajzadeh
+```
+
+Don't run both at the same time: they would both answer the shortcut.
 
 ### Option 1: Release zip
 
-1. Download `clipwind@farajzadeh.shell-extension.zip` from the [latest release](https://github.com/Kraymer/clipwind/releases/latest).
+1. Download `clipwind@kraymer.shell-extension.zip` from the [latest release](https://github.com/Kraymer/clipwind/releases/latest).
 2. Install it:
    ```bash
-   gnome-extensions install --force clipwind@farajzadeh.shell-extension.zip
+   gnome-extensions install --force clipwind@kraymer.shell-extension.zip
    ```
 3. **Log out and back in.** On Wayland, GNOME Shell only picks up new extensions when it starts.
 4. Enable it:
    ```bash
-   gnome-extensions enable clipwind@farajzadeh
+   gnome-extensions enable clipwind@kraymer
    ```
 
 ### Option 2: From source
@@ -69,7 +75,7 @@ make enable
 ### Check that it is running
 
 ```bash
-gnome-extensions info clipwind@farajzadeh    # State: ACTIVE
+gnome-extensions info clipwind@kraymer    # State: ACTIVE
 ```
 
 A paste icon appears in the top bar, and **Ctrl + Super + V** opens the popup.
@@ -78,7 +84,7 @@ A paste icon appears in the top bar, and **Ctrl + Super + V** opens the popup.
 
 Install the new version the same way, then log out and back in. From source: `git pull && make install` in your clone.
 
-> **extensions.gnome.org:** the Clipwind listed there (once approved) is the [original version](https://github.com/farajzadeh/clipwind), without image history. Installing it, or letting it update, replaces this fork.
+> **extensions.gnome.org:** the Clipwind listed there (once approved) is the [original version](https://github.com/farajzadeh/clipwind), without image history. It is a separate extension (`clipwind@farajzadeh`) and doesn't update this fork.
 
 ## Usage
 
@@ -157,7 +163,7 @@ Open the settings from the top bar menu, from the **Extensions** app, or with `m
 All settings are also available with `gsettings`:
 
 ```bash
-gsettings --schemadir ~/.local/share/gnome-shell/extensions/clipwind@farajzadeh/schemas \
+gsettings --schemadir ~/.local/share/gnome-shell/extensions/clipwind@kraymer/schemas \
   list-recursively org.gnome.shell.extensions.clipwind
 ```
 
