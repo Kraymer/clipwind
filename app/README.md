@@ -6,7 +6,7 @@ Hold **Ctrl + Super** (**Ctrl + Cmd** on macOS), tap **V** to step back through 
 
 > **On GNOME, use the extension.** It is built into GNOME Shell and works better there.
 
-> **Status: preview (0.1).** The X11 version is tested end to end. Wayland outside GNOME and macOS are built by CI but haven't been tried on real machines yet. Please [open an issue](https://github.com/farajzadeh/clipwind/issues) if something doesn't work.
+> **Status: preview (0.1).** The X11 version is tested end to end. Wayland outside GNOME and macOS are built by CI but haven't been tried on real machines yet. Please [open an issue](https://github.com/Kraymer/clipwind/issues) if something doesn't work.
 
 ## What works where
 
@@ -19,7 +19,7 @@ Hold **Ctrl + Super** (**Ctrl + Cmd** on macOS), tap **V** to step back through 
 
 ## Install
 
-Download from the [releases page](https://github.com/farajzadeh/clipwind/releases) (the `app-v…` releases):
+Download from the [releases page](https://github.com/Kraymer/clipwind/releases) (the `app-v…` releases):
 
 - **Debian, Ubuntu, Mint:** `sudo apt install ./Clipwind_*_amd64.deb`
 - **Fedora, openSUSE:** `sudo dnf install ./Clipwind-*.x86_64.rpm`

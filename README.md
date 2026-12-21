@@ -39,15 +39,11 @@ Inspired by [Flycut](https://github.com/TermiT/Flycut) on macOS.
 
 ## Install
 
-### Option 1: GNOME Extensions website
+These instructions install this fork, [Kraymer/clipwind](https://github.com/Kraymer/clipwind), which adds images to the history. It keeps the extension ID `clipwind@farajzadeh`, so it replaces the original Clipwind if you had it installed.
 
-*Coming soon: Clipwind has been submitted to [extensions.gnome.org](https://extensions.gnome.org) and is waiting for review.*
+### Option 1: Release zip
 
-Once it's approved, you can install it with one click from the website, or from the **Extension Manager** app (`sudo apt install gnome-shell-extension-manager`): search for **Clipwind**, then click **Install**.
-
-### Option 2: Release zip
-
-1. Download `clipwind@farajzadeh.shell-extension.zip` from the [latest release](https://github.com/farajzadeh/clipwind/releases/latest).
+1. Download `clipwind@farajzadeh.shell-extension.zip` from the [latest release](https://github.com/Kraymer/clipwind/releases/latest).
 2. Install it:
    ```bash
    gnome-extensions install --force clipwind@farajzadeh.shell-extension.zip
@@ -58,17 +54,17 @@ Once it's approved, you can install it with one click from the website, or from 
    gnome-extensions enable clipwind@farajzadeh
    ```
 
-### Option 3: From source
+### Option 2: From source
 
 ```bash
-git clone https://github.com/farajzadeh/clipwind.git
+git clone https://github.com/Kraymer/clipwind.git
 cd clipwind
 make install        # copies the files and compiles the settings schema
 # log out and back in, then:
 make enable
 ```
 
-`make pack` builds the zip from option 2 into `dist/`.
+`make pack` builds the zip from option 1 into `dist/`.
 
 ### Check that it is running
 
@@ -80,7 +76,9 @@ A paste icon appears in the top bar, and **Ctrl + Super + V** opens the popup.
 
 ### Updating
 
-Install the new version the same way, then log out and back in.
+Install the new version the same way, then log out and back in. From source: `git pull && make install` in your clone.
+
+> **extensions.gnome.org:** the Clipwind listed there (once approved) is the [original version](https://github.com/farajzadeh/clipwind), without image history. Installing it, or letting it update, replaces this fork.
 
 ## Usage
 

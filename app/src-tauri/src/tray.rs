@@ -9,7 +9,7 @@ use tauri_plugin_opener::OpenerExt as _;
 
 const TRAY_ID: &str = "clipwind";
 const RECENT: usize = 10;
-const SETUP_URL: &str = "https://github.com/farajzadeh/clipwind/tree/main/app#wayland-hold-to-paste-setup";
+const SETUP_URL: &str = "https://github.com/Kraymer/clipwind/tree/main/app#wayland-hold-to-paste-setup";
 
 struct TrayInfo {
     platform: Platform,

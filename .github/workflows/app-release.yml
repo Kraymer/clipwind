@@ -59,7 +59,7 @@ jobs:
             **Linux:** `.deb` (Debian, Ubuntu, Mint), `.rpm` (Fedora, openSUSE) or `.AppImage` (any distro).
             **macOS:** `.dmg` (Apple Silicon and Intel).
 
-            Setup and permissions: https://github.com/farajzadeh/clipwind/blob/main/app/README.md
+            Setup and permissions: https://github.com/Kraymer/clipwind/blob/main/app/README.md
           releaseDraft: false
           prerelease: true
           args: ${{ matrix.args }}
